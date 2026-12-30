@@ -62,10 +62,6 @@ export default function NotFound() {
               { label: "Our Projects", href: "/projects" },
               { label: "Contact Us", href: "/contact" },
               { label: "About TechPro", href: "/about" },
-              {
-                label: "Furnace Maintenance",
-                href: "/services/furnace-maintenance",
-              },
             ].map((link) => (
               <Link
                 key={link.href}

@@ -48,6 +48,13 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
+      // Temporary (307): Google indexed these while the blog was briefly live.
+      // Remove when the blog ships again.
+      {
+        source: "/blog/:path*",
+        destination: "/",
+        permanent: false,
+      },
     ];
   },
 };
