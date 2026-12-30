@@ -48,10 +48,30 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       },
-      // Temporary (307): Google indexed these while the blog was briefly live.
-      // Remove when the blog ships again.
+      // Temporary (307): Google indexed these while the pages were briefly live.
+      // Remove each one when its pages ship again.
       {
         source: "/blog/:path*",
+        destination: "/",
+        permanent: false,
+      },
+      {
+        source: "/service-areas/:path*",
+        destination: "/#service-areas",
+        permanent: false,
+      },
+      {
+        source: "/brands",
+        destination: "/",
+        permanent: false,
+      },
+      {
+        source: "/reviews",
+        destination: "/",
+        permanent: false,
+      },
+      {
+        source: "/estimate",
         destination: "/",
         permanent: false,
       },
